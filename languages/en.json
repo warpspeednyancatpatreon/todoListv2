@@ -1,0 +1,19 @@
+{
+    "TITLE":{
+        "TITLE":"ToDo List v2"
+    },
+    "TABS":{
+        "TABSTITLES":"todo-list"
+    },
+    "BUTTONS":{
+        "OPEN":"Open todo-list",
+        "DELETEALL":"Delete all todos",
+        "ADD":"Add to-do",
+        "UPDATE":"Update todo",
+        "DELETE":"Delete todo",
+        "GETALL":"Fetch all todos"
+    },
+    "TOOLTIPS":{
+        "TEST":"this is a tooltip"
+    }
+}
